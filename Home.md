@@ -14,3 +14,9 @@ JTS Topology Suite is, in fact, Java API providing spatial object model and fund
 * Topological graphs manipulation 
 * Generic geometry I/O support: WKT, WKB, GML, SHP
 
+### Supported External Managed APIs
+
+* OSGeo [Feature Data Objects](http://fdo.osgeo.org/) (FDO) geometries 
+* OSGeo MapGuide Server (FDO-based) geometries 
+* Autodesk ObjectARX geometries (a.k.a. entities) 
+* Oracle Data Provider for .NET (ODP.NET) geometries - see related wiki page 

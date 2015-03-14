@@ -30,4 +30,4 @@ Unfortunately, truncating coordinates moves them slightly. Line segments which w
 
 JTS handles dimensional collapses as gracefully as possible, by forming the lower-dimension Geometry resulting from the collapse.
 
-Part of material provided on this page is Copyright by [The Jump Project](http://www.jump-project.org) and [Vivid Solutions, Inc](http://www.vividsolutions.com).
+Part of material provided on this page is Copyright by [The Jump Project](http://www.vividsolutions.com/jump/) and [Vivid Solutions, Inc](http://www.vividsolutions.com).

@@ -1,4 +1,4 @@
-## Introduction ##
+# MapGuide Reader/Writer
 
 A reader/writer for geometric primitives exposed by OSGeo MapGuide Server.
 Before further reading, please see [FDO Reader/Writer](http://code.google.com/p/tf-net/wiki/FdoReaderWriter) and [Binary Predicates](http://code.google.com/p/tf-net/wiki/JtsBinaryPredicates) introductory notes. Although MapGuide relays on it's own (FDO-based) spatial filters, there are situations when they are simply not enough - most often FDO providers don't expose necessary binary predicates by design. On the other hand, you can use rich JTS API to perform targeted geospatial analysis and bounce results back to MapGuide in some form (i.e. redlining, feature or spatial filter, etc).
@@ -7,13 +7,9 @@ Before further reading, please see [FDO Reader/Writer](http://code.google.com/p/
 
 **MapGuide Writer** reads features based on JTS model and creates their MapGuide Server representation.
 
-
 ## Components ##
 
 A `Topology.IO.MapGuide.dll` library file available for download [here](http://code.google.com/p/tf-net/downloads/list). Library exposes `MgReader` and `MgWriter` classes residing within `Topology.IO.MapGuide` namespace.
-
-
-# MapGuide Reader/Writer
 
 ## Prerequisites ##
 

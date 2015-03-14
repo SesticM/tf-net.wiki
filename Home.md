@@ -19,7 +19,7 @@ JTS Topology Suite is, in fact, Java API providing spatial object model and fund
 * OSGeo [Feature Data Objects](http://fdo.osgeo.org/) (FDO) geometries
 * OSGeo [MapGuide Server](http://mapguide.osgeo.org/) (FDO-based) geometries
 * Autodesk [ObjectARX](http://usa.autodesk.com/adsk/servlet/index?id=773204&siteID=123112) geometries (a.k.a. entities)
-* Oracle [Data Provider for .NET](http://www.oracle.com/technology/tech/windows/odpnet/index.html) (ODP.NET) geometries - see related [wiki page](http://code.google.com/p/tf-net/wiki/OdpReaderWriter)
+* Oracle [Data Provider for .NET](http://www.oracle.com/technetwork/topics/dotnet/index-085163.html) (ODP.NET) geometries - see related [wiki page](http://code.google.com/p/tf-net/wiki/OdpReaderWriter)
 
 ### Package Components Available For Download
 

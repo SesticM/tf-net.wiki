@@ -42,7 +42,7 @@ JTS Topology Suite is, in fact, Java API providing spatial object model and fund
 TF.NET is primarily based on other people's work related to topology manipulation, hence special acknowledgement to them. Referred libraries were additionally repackaged and their namespaces renamed for easier use. Please download copyright disclaimer for detailed description.
 
 * Vivid Solutions' [JTS Topology Suite](http://www.vividsolutions.com/jts/jtshome.htm)
-* Diego Guidi's [NetTopologySuite](http://code.google.com/p/nettopologysuite/)
+* Diego Guidi's [NetTopologySuite](https://github.com/NetTopologySuite/NetTopologySuite)
 * Morten Nielsen's [SharpMap](http://www.codeplex.com/SharpMap/)
 * Urban Science Applications' [GeoTools.NET](http://sourceforge.net/projects/geotoolsnet/)
 * Jonathan de Halleux's [QuickGraph](http://www.codeplex.com/quickgraph/)

@@ -1,5 +1,3 @@
-# Building TF.NET on Windows #
-
 TF.NET consists of a single Core library accompanied by number of Reader/Writer libraries. Building Core library is rather straightforward since it's dependant on .NET 2.0 Framework only. It is Readers/Writers you should understand a bit more in-depth.
 TF.NET Readers/Writers are separate libraries, each depending on it's underlying platform/API. To be able to build specific Reader/Writer you need to reference necessary files not found in the SVN Trunk due to the possible copyright issues.
 

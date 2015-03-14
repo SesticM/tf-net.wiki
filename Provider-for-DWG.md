@@ -1,4 +1,4 @@
-## Introduction ##
+# DWG Reader/Writer
 
 A reader/writer for geometric entities exposed by Autodesk AutoCAD and it's verticals.
 

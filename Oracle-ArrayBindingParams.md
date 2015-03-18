@@ -62,7 +62,8 @@ public static DataSet MaterializeDataSet(string _connectionString, string _sqlSe
 			_oraconn.Close();
 		}
 	} //using oraconn
-	if (ds != null)
+	
+        if (ds != null)
 	{
 		if (ds.Tables != null && ds.Tables[0] != null)
 		return ds;
@@ -75,104 +76,57 @@ After the loading of the dataset the insert structures and objects get dynamical
 
 The ‘throttle”, if you will, is the parameter `_maxarraybindcount`. This value is used to dimension the ‘rows’ index of the array. Very important to say the least and it is some fun to play with.
 
-```
+```csharp
 public static DataSet MaterializeDataSet(string _connectionString, string _sqlSelect, bool _returnProviderSpecificTypes, bool _includeSchema, bool _fillTable)
-
 {
-
 	DataSet ds = null;
-
 	using(OracleConnection _oraconn = new OracleConnection(_connectionString))
-
 	{
-
 		try
-
 		{
-
 			_oraconn.Open();
-
 			using(OracleCommand cmd = new OracleCommand(_sqlSelect, _oraconn))
-
 			{
-
 				cmd.CommandType = CommandType.Text;
-
 				using(OracleDataAdapter da = new OracleDataAdapter(cmd))
-
 				{
-
 					da.ReturnProviderSpecificTypes = _returnProviderSpecificTypes;
-
 					if (_includeSchema == true)
-
 					{
-
 						ds = new DataSet("SCHEMASUPPLIED");
-
 						da.FillSchema(ds, SchemaType.Source);
-
 						if (_fillTable == true)
-
 						da.Fill(ds.Tables[0]);
-
 					} else
-
 					{
-
 						ds = new DataSet("SCHEMANOTSUPPLIED");
-
 						if (_fillTable == true)
-
 						da.Fill(ds);
-
 					}
-
 					ds.Tables[0].TableName = "Table";
-
 				} //using da
-
 			} //using cmd
-
 		} catch (OracleException _oraEx)
-
 		{
-
 			throw (_oraEx); // Actually rethrow
-
 		} catch (System.Exception _sysEx)
-
 		{
-
 			throw (_sysEx); // Actually rethrow
-
 		} finally
-
 		{
-
 			if (_oraconn.State == ConnectionState.Broken || _oraconn.State == ConnectionState.Open)
-
-			_oraconn.Close();
-
+   		        _oraconn.Close();
 		}
-
 	} //using oraconn
 
 	if (ds != null)
-
 	{
-
 		if (ds.Tables != null && ds.Tables[0] != null)
-
 		return ds;
-
 		else return null;
-
 	} else return null;
-
 }
 ```
-
 
 # Credits #
 

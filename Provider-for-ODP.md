@@ -2,9 +2,9 @@
 
 This wiki page references a series of articles kindly contributed by Dennis Jonio. In general, articles refer to implementing a geometry Reader/Writer for Oracle ODP.NET. In the near future, TF.NET should provide a Reader/Writer IO library to support ODP.NET geometries' conversions "out-of-the-box".
 
-03/04/2010 - **More here and more up-to-date:** [Topology Framework Blog](http://topologyframework.blogspot.com)
-I have and will leave these as orignally posted. Additions and changes to some of the objects shown here are on the above mentioned site.
-r, dennis
+> 03/04/2010 - **More here and more up-to-date:** [Topology Framework Blog](http://topologyframework.blogspot.com)
+> I have and will leave these as orignally posted. Additions and changes to some of the objects shown here are on the above mentioned site.
+> r, dennis
 
 ### Related Articles
 

@@ -10,7 +10,7 @@ Within this series of articles I have pretty well illustrated Oracle’s ODP.NET
 
 Here is an example sequence of events:
 
-```
+``
 using Autodesk.AutoCAD.ApplicationServices;
 using Autodesk.AutoCAD.DatabaseServices;
 using Autodesk.AutoCAD.EditorInput;
@@ -87,7 +87,7 @@ namespace YOURCLEVERAPPNAME
         }
     }//eoc Initialize
 }//eons
-```
+``
 Hope you have enjoyed...
 
 ## Credits #

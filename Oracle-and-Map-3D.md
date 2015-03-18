@@ -10,7 +10,7 @@ Within this series of articles I have pretty well illustrated Oracle’s ODP.NET
 
 Here is an example sequence of events:
 
-``
+```
 using Autodesk.AutoCAD.ApplicationServices;
 using Autodesk.AutoCAD.DatabaseServices;
 using Autodesk.AutoCAD.EditorInput;
@@ -38,6 +38,7 @@ namespace YOURCLEVERAPPNAME
     {
         public static string LocationOfDll;
         public static string forReadDwgFileInit = "forReadDwgFileInit.dwg";
+        
         public YOURCLEVERAPPNAME()
         {
             Assembly callee = Assembly.GetExecutingAssembly();
@@ -63,8 +64,8 @@ namespace YOURCLEVERAPPNAME
             using (DocumentLock docLock = doc.LockDocument())
             {
                   // do whatever needs doing
-      }
-  }
+            }
+        }
     }//eoc YOURCLEVERAPPNAME
 
     public class Initialization : Autodesk.AutoCAD.Runtime.IExtensionApplication
@@ -87,7 +88,8 @@ namespace YOURCLEVERAPPNAME
         }
     }//eoc Initialize
 }//eons
-``
+```
+
 Hope you have enjoyed...
 
 ## Credits #
